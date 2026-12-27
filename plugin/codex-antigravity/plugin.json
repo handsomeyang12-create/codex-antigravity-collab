@@ -1,0 +1,6 @@
+{
+  "name": "codex-antigravity",
+  "displayName": "Codex 桌面协作",
+  "description": "在指定项目创建桌面对话并回报运行状态。只响应本机请求，无归档或删除操作。",
+  "version": "1.0.0"
+}

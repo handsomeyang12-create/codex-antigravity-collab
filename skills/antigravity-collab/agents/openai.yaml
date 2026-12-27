@@ -1,0 +1,6 @@
+interface:
+  display_name: "反重力协作"
+  short_description: "GPT 规划和验收，反重力在指定桌面项目中新建对话执行并回传结果"
+  default_prompt: "用 $antigravity-collab 协作，GPT 出主意，反重力干活，完成后由 GPT 验收。"
+policy:
+  allow_implicit_invocation: true
